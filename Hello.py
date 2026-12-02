@@ -1,1 +1,1 @@
-print("Krishu & ridu & rittu")
+print("Connecting Github  repo to jenkins")
