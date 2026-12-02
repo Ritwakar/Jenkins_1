@@ -1,0 +1,1 @@
+print("Krishu & ridu & rittu")
